@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey there, I'm Harold-Thomas-319 📚
 
-<!--
-**Harold-Thomas-319/Harold-Thomas-319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer. Powered by coffee and curiosity.
 
-Here are some ideas to get you started:
+> Hello there, I'm an ML engineer. Into puzzles and reading papers. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- `Python & pandas`
+- `Go`
+- `Bash`
+- `Zig`
+- `Swift & iOS`
+- `Swift`
+
+### Spoken languages
+
+- Speaks Turkish
+
+### A few things about me
+
+- 📍 Based in Oulu Finland
+- 🌱 Learning Croatian and Japanese
+- 🔭 Currently building an open-source library
+
+_That's all for now — have a great day._
